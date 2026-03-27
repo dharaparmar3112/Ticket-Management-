@@ -8,6 +8,7 @@ function CreateTicket() {
   const [desc, setDesc] = useState("");
   const [address, setAddress] = useState("");
   const [contact, setContact] = useState("");
+  const [damageType, setDamageType] = useState("Internal");
   const [priority, setPriority] = useState("Low");
   const [selectedWorkerId, setSelectedWorkerId] = useState("");
   const [error, setError] = useState("");
